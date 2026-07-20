@@ -1,8 +1,8 @@
 # Hey, I'm Alex
 
-I build agent systems the way you'd build any production system: **deterministic cores, agentic edges**. The predictable parts run as tested code with real contracts (exit codes, schemas, golden cases). The models handle judgment and ambiguity at the boundaries, and nothing they touch gets trusted without a gate.
+I build agentic systems the way you'd build any production system: **deterministic cores, agentic edges**. The predictable parts run as tested code with real contracts (exit codes, schemas, golden cases). The models handle judgment and ambiguity at the boundaries, and nothing they touch gets trusted without a gate.
 
-Day job: AI Ops Lead at a PIM/DAM SaaS company, where I run agentic automation across product data operations. Nights and weekends: the repos below.
+Day job: AI Ops at a PIM/DAM SaaS company, where I run agentic automation across product data operations. Nights and weekends: the repos below :-)
 
 ## What that looks like in practice
 
