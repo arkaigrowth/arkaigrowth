@@ -14,6 +14,7 @@ Day job: AI Ops at a PIM/DAM SaaS company, where I run agentic automation across
 | [**eval-factory**](https://github.com/arkaigrowth/eval-factory) | Evidence-backed improvement lifecycle for agent tooling: a real state machine (captured to promoted), fingerprint dedup, blind-eval gates, and hash-verified promotion receipts. Agents that modify their own tools need audit trails. |
 | [**agent-skills**](https://github.com/arkaigrowth/agent-skills) | Nine skills and a command pack in daily use: tiered repo security scanning, LLM-output validators, agent-fleet safety guardrails, credential hygiene, and more. |
 | [**rlm**](https://github.com/arkaigrowth/rlm) | MCP server implementing Recursive Language Model patterns: treat 10M+ token contexts as external variables instead of stuffing the window. Based on MIT research. |
+| [**dictation-nudge**](https://github.com/arkaigrowth/dictation-nudge) | A Hammerspoon module that meters typing against a refillable allowance and nudges you to dictate instead. One Lua file. The keystroke tap keeps timing and never keys, and an offline test suite checks that claim against the code. |
 
 ## How I work
 
